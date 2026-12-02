@@ -1,0 +1,37 @@
+title: 人工智能导论（第5版）
+description: >-
+  《人工智能导论（第5版）》王万良编著，高等教育出版社。全书 11 章 OCR 全文在线阅读，
+  涵盖知识表示与知识图谱、确定性/不确定性推理、搜索求解、智能计算、专家系统与机器学习、
+  人工神经网络、多智能体、自然语言处理与游戏 AI。
+url: "https://ob.318611.xyz"
+baseurl: "/ai_intro"
+lang: zh-CN
+
+theme: jekyll-theme-modernist
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+markdown: kramdown
+highlighter: rouge
+
+kramdown:
+  syntax_highlighter: rouge
+  math_engine: none
+
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: default
+
+exclude:
+  - secret
+  - "*.pdf"
+  - book_ocr.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules
